@@ -442,6 +442,76 @@
       "reason": "大会準MVP（2026-11-08 vs CTYホークス）"
     },
     {
+      "id": "wp-mvp-kazk5t3jvjw8qrh11orw",
+      "autoGame": "kazk5t3jvjw8qrh11orw",
+      "autoType": "mvp",
+      "playerId": "pl-nakayama",
+      "season": "2026",
+      "date": "2026-11-22",
+      "points": 2000,
+      "reason": "大会試合MVP（2026-11-22 vs 一撃）"
+    },
+    {
+      "id": "wp-mvp2-kazk5t3jvjw8qrh11orw",
+      "autoGame": "kazk5t3jvjw8qrh11orw",
+      "autoType": "mvp2",
+      "playerId": "7lrk29vxyuof6dbsccob",
+      "season": "2026",
+      "date": "2026-11-22",
+      "points": 1000,
+      "reason": "大会準MVP（2026-11-22 vs 一撃）"
+    },
+    {
+      "id": "wp-mvp-7ilhj6oyw5xvn8johula",
+      "autoGame": "7ilhj6oyw5xvn8johula",
+      "autoType": "mvp",
+      "playerId": "pl-nakao",
+      "season": "2026",
+      "date": "2026-11-22",
+      "points": 2000,
+      "reason": "大会試合MVP（2026-11-22 vs ユナイト）"
+    },
+    {
+      "id": "wp-mvp2-7ilhj6oyw5xvn8johula",
+      "autoGame": "7ilhj6oyw5xvn8johula",
+      "autoType": "mvp2",
+      "playerId": "pl-hirooka",
+      "season": "2026",
+      "date": "2026-11-22",
+      "points": 1000,
+      "reason": "大会準MVP（2026-11-22 vs ユナイト）"
+    },
+    {
+      "id": "wp-mvp2-t8exbmj728ypj5wdtepw",
+      "autoGame": "t8exbmj728ypj5wdtepw",
+      "autoType": "mvp2",
+      "playerId": "pl-nakao",
+      "season": "2026",
+      "date": "2026-11-29",
+      "points": 1000,
+      "reason": "大会準MVP（2026-11-29 vs せせらぎBC）"
+    },
+    {
+      "id": "wp-mvp-ygiq5mao79r66sofb3dl",
+      "autoGame": "ygiq5mao79r66sofb3dl",
+      "autoType": "mvp",
+      "playerId": "7lrk29vxyuof6dbsccob",
+      "season": "2026",
+      "date": "2026-12-13",
+      "points": 2000,
+      "reason": "大会試合MVP（2026-12-13 vs STORMS）"
+    },
+    {
+      "id": "wp-mvp2-ygiq5mao79r66sofb3dl",
+      "autoGame": "ygiq5mao79r66sofb3dl",
+      "autoType": "mvp2",
+      "playerId": "pl-nakao",
+      "season": "2026",
+      "date": "2026-12-13",
+      "points": 1000,
+      "reason": "大会準MVP（2026-12-13 vs STORMS）"
+    },
+    {
       "id": "sb-18fyqq4f244wvkrp6jhv",
       "playerId": "pl-tsunoda-atsuki",
       "season": "2026",

@@ -1004,6 +1004,165 @@
       "photo": "",
       "memo": "",
       "source": "scorebook"
+    },
+    {
+      "id": "kazk5t3jvjw8qrh11orw",
+      "season": "2026",
+      "date": "2026-11-22",
+      "gameNo": 1,
+      "opponent": "一撃",
+      "venue": "",
+      "kind": "tour",
+      "tourney": "草敬リーグ",
+      "topBottom": "top",
+      "scoreFor": 9,
+      "scoreAgainst": 0,
+      "innings": {
+        "for": [
+          1,
+          3,
+          3,
+          1,
+          1,
+          0,
+          0
+        ],
+        "against": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mvp": "pl-nakayama",
+      "mvp2": "7lrk29vxyuof6dbsccob",
+      "start": "",
+      "end": "",
+      "photo": "",
+      "memo": "",
+      "source": "scorebook"
+    },
+    {
+      "id": "7ilhj6oyw5xvn8johula",
+      "season": "2026",
+      "date": "2026-11-22",
+      "gameNo": 1,
+      "opponent": "ユナイト",
+      "venue": "",
+      "kind": "tour",
+      "tourney": "草敬リーグ",
+      "topBottom": "top",
+      "scoreFor": 6,
+      "scoreAgainst": 3,
+      "innings": {
+        "for": [
+          0,
+          0,
+          1,
+          0,
+          3,
+          2,
+          0
+        ],
+        "against": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "mvp": "pl-nakao",
+      "mvp2": "pl-hirooka",
+      "start": "",
+      "end": "",
+      "photo": "",
+      "memo": "",
+      "source": "scorebook"
+    },
+    {
+      "id": "t8exbmj728ypj5wdtepw",
+      "season": "2026",
+      "date": "2026-11-29",
+      "gameNo": 1,
+      "opponent": "せせらぎBC",
+      "venue": "",
+      "kind": "tour",
+      "tourney": "ウィンターリーグ",
+      "topBottom": "bottom",
+      "scoreFor": 7,
+      "scoreAgainst": 6,
+      "innings": {
+        "for": [
+          1,
+          0,
+          0,
+          4,
+          0,
+          2
+        ],
+        "against": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          4,
+          0
+        ]
+      },
+      "mvp": "__guest",
+      "mvp2": "pl-nakao",
+      "start": "",
+      "end": "",
+      "photo": "",
+      "memo": "",
+      "source": "scorebook"
+    },
+    {
+      "id": "ygiq5mao79r66sofb3dl",
+      "season": "2026",
+      "date": "2026-12-13",
+      "gameNo": 1,
+      "opponent": "STORMS",
+      "venue": "せせらぎ東2",
+      "kind": "tour",
+      "tourney": "ウィンターリーグ準決勝",
+      "topBottom": "bottom",
+      "scoreFor": 1,
+      "scoreAgainst": 3,
+      "innings": {
+        "for": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "against": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      "mvp": "7lrk29vxyuof6dbsccob",
+      "mvp2": "pl-nakao",
+      "start": "",
+      "end": "",
+      "photo": "",
+      "memo": "",
+      "source": "scorebook"
     }
   ]
 }

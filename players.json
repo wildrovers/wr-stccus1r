@@ -140,7 +140,7 @@
     },
     {
       "id": "pl-maeyama",
-      "name": "前山",
+      "name": "前山 修平",
       "kana": "",
       "number": "",
       "position": "三塁手",
@@ -152,7 +152,7 @@
       "look": {
       },
       "source": "scorebook",
-      "photo": ""
+      "photo": "pp-2432bcb8198a9da3a1b1f3d51ac2ef11.jpg"
     },
     {
       "id": "pl-masaki",
@@ -530,5 +530,5 @@
       "photo": ""
     }
   ],
-  "updatedAt": "2026-11-09T14:03:47Z"
+  "updatedAt": "2026-12-18T16:31:12Z"
 }

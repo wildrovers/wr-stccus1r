@@ -456,7 +456,7 @@ const VIEWS = {};
 VIEWS.roster = () => {
   const ps = D().players.players.slice().sort((a, b) => (a.active === false) - (b.active === false) || (parseInt(a.number, 10) || 9999) - (parseInt(b.number, 10) || 9999));
   if (!ps.length) return { title: '⚾ 選手名鑑', html: emptyMsg('選手がまだ登録されていません。') };
-  const note = S.kind === 'all' ? '' : `（${C.KIND_LABEL[S.kind]}だけ。WPは${C.KIND_LABEL[S.kind]}のMVP・準MVPの分だけで、手入力のWPは含みません）`;
+  const note = '';
   const html = `${kindChips()}<div class="muted" style="margin:-4px 0 8px">MVP・準MVPの回数とWPは ${esc(SL())} の集計です${note}</div><div class="roster">${ps.map(p => {
     const wp = C.wpSummary(D(), p.id, SC()).current, m = C.mvpCounts(D(), p.id, SC());
     return `<div class="pcard ${p.active === false ? 'inactive' : ''}" data-player="${esc(p.id)}">
@@ -482,7 +482,7 @@ VIEWS.ranking = (prm = {}) => {
   if (key === 'MVP2') qual = '試合の準MVPに選ばれた回数です。';
   if (cat.group !== 'etc' && !cat.rate) qual = `${cat.higher ? '多い順' : '少ない順'}。0の選手は表示しません。`;
   if (key === 'MVP') qual = '試合MVPの獲得回数です（月間・年間MVPは選手プロフィールに表示）。';
-  if (key === 'WP') qual = (S.kind === 'all' ? '今シーズンの獲得WP合計。' : `${C.KIND_LABEL[S.kind]}のMVP・準MVPで付いたWPだけの合計です（手入力のWPは「全試合」のときだけ数えます）。`) + '「▲▼」は最新の付与日より前の順位との比較です。';
+  if (key === 'WP') qual = (S.kind === 'all' ? '今シーズンの獲得WP合計。' : `${C.KIND_LABEL[S.kind]}の獲得WP合計。`) + '「▲▼」は最新の付与日より前の順位との比較です。';
   const list = r.items.length ? r.items.map(it => {
     const cls = it.rank <= 3 ? 'r' + it.rank : '';
     let chg = '';
